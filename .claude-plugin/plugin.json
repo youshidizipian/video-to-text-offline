@@ -1,0 +1,23 @@
+{
+  "name": "video-to-text-offline",
+  "version": "1.1.0",
+  "description": "视频转文字（video to text）：链接或本地视频一条命令出逐字稿，本机 SenseVoice 离线转写。含链接下载与音轨提取两个配套技能。",
+  "author": {
+    "name": "youshidizipian",
+    "url": "https://github.com/youshidizipian"
+  },
+  "homepage": "https://github.com/youshidizipian/video-to-text-offline",
+  "repository": "https://github.com/youshidizipian/video-to-text-offline",
+  "license": "MIT",
+  "keywords": [
+    "video-to-text",
+    "transcription",
+    "speech-to-text",
+    "offline",
+    "sensevoice",
+    "ffmpeg",
+    "yt-dlp",
+    "视频转文字",
+    "逐字稿"
+  ]
+}

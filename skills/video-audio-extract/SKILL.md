@@ -1,6 +1,6 @@
 ---
 name: video-audio-extract
-description: 把本地视频/音频提取音轨或转成 MP3/M4A/WAV/FLAC，自动探测编码后决定 stream copy（-c:a copy）还是重编码，避免无谓转码、速度快到磁盘 I/O 上限；支持多音轨选择、FormatFactory 内置 FFmpeg 与系统 FFmpeg。当用户要求“提取视频音轨”“视频转音频”“视频转 MP3”“抽人声/配乐”“只要声音不要画面”时使用。想要文字稿请用 video-to-text；要从链接下载请用 video-link-downloader。
+description: 视频转音频 / 提取音轨（extract audio, video to mp3）：把本地 mp4/mkv/mov/flv 里的声音单独存成 mp3、m4a、wav、flac。先 ffprobe 探测编码，容器兼容就 stream copy（-c:a copy，速度到磁盘 I/O 上限），不兼容才重编码；支持多音轨选择、批量、纯命令行绕开 GUI。用户说“提取视频音轨”“视频转音频”“视频转 MP3”“抽人声/配乐”“只要声音不要画面”“FormatFactory 转音频太慢”时使用。要文字稿请用 video-to-text；要从链接下载请用 video-link-downloader。
 agent_created: true
 ---
 

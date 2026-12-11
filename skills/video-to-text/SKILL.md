@@ -1,6 +1,6 @@
 ---
 name: video-to-text
-description: 视频链接、本地音视频文件或整个目录 → 文字稿（逐字稿/转录/听写/字幕底稿），一条命令完成。自动下载音轨、转 16 kHz 单声道 FLAC、用本机 SenseVoice 离线转写并输出 txt/md/json；批量只加载一次模型，全程本地、不联网、不上传。用户给视频网址（B站/YouTube/抖音/小红书等）、发来 mp4/mkv/mov、丢一个课程或会议录音目录，说“视频转文字”“转文稿”“转录”“听写”“整理成逐字稿”“听听说了什么”时使用。This is the single entry point for turning any video link or media file into a transcript.
+description: 视频转文字（video to text / transcribe video）：B站、YouTube、抖音、小红书等视频链接，或本地 mp4/mkv/mov/音频文件、整个目录，一条命令出逐字稿（txt/md/json）。本机 SenseVoice 离线转写，不联网、不上传、无需 API key，批量只加载一次模型。用户说“视频转文字”“把视频转成文字”“转文稿”“转录”“听写”“整理成逐字稿”“出字幕底稿”“听听这视频说了什么”“transcribe this video”“video to transcript”时使用。只要 mp3/m4a/wav 请用 video-audio-extract；只要能下载视频/音频/封面请用 video-link-downloader。This is the single entry point for turning any video link or media file into a transcript.
 agent_created: true
 ---
 

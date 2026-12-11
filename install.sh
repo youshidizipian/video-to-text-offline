@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# 把本仓库的三个技能安装到 agent 技能根目录。
-#   ./install.sh                 → 装到 ~/.workbuddy/skills
-#   SKILLS_DIR=/path ./install.sh → 装到指定目录
-#   ./install.sh --link         → 建软链接（改仓库即生效，Windows 需开发者模式）
+# 把本仓库 skills/ 下的技能安装到 agent 技能根目录。
+#   ./install.sh                              → 装到 ~/.workbuddy/skills
+#   SKILLS_DIR=~/.claude/skills ./install.sh  → 装到 Claude Code
+#   ./install.sh --link                       → 建软链接（改仓库即生效，Windows 需开发者模式）
 
 set -euo pipefail
 
@@ -11,12 +11,15 @@ TARGET="${SKILLS_DIR:-$HOME/.workbuddy/skills}"
 MODE="copy"
 [ "${1:-}" = "--link" ] && MODE="link"
 
-SKILLS=(video-link-downloader video-audio-extract video-to-text)
+SRC_ROOT="$HERE/skills"
+[ -d "$SRC_ROOT" ] || { echo "找不到 $SRC_ROOT" >&2; exit 1; }
+
+SKILLS=(video-to-text video-link-downloader video-audio-extract)
 
 mkdir -p "$TARGET"
 
 for s in "${SKILLS[@]}"; do
-  src="$HERE/$s"
+  src="$SRC_ROOT/$s"
   dst="$TARGET/$s"
   [ -f "$src/SKILL.md" ] || { echo "跳过 $s：缺少 SKILL.md" >&2; continue; }
 

@@ -1,6 +1,6 @@
 ---
 name: video-link-downloader
-description: 把视频链接保存成本地文件：视频、音频、封面，可选清晰度、批量下载、处理 m3u8/mp4 流。当用户给出视频网址（YouTube、B站、抖音、小红书、微博、Vimeo、Twitter/X、TikTok 等 yt-dlp 支持的站点）并要求下载/保存/离线/只要音频只要封面/选 1080p 时使用。基于 SnapAny 逆向出的「解析元数据 → 并发分段下载 → ffmpeg 合并转码」流水线，自动引导 yt-dlp 与 ffmpeg。只要文字稿请用 video-to-text；本地文件抽音轨请用 video-audio-extract。This skill should be used when downloading a video/audio from a URL, choosing a resolution, batch downloading links, or troubleshooting a failed download.
+description: 视频下载 / 保存视频链接（download video, save video from URL）：把 YouTube、B站、抖音、小红书、微博、Vimeo、Twitter/X、TikTok 等 yt-dlp 支持的站点链接保存成本地文件——视频、音频或封面，可选清晰度（1080p/720p）、批量下载、处理 m3u8/mp4 流。用户说“下载这个视频”“保存视频”“只要音频”“只要封面”“选 1080p”“离线存下来”时使用。只要文字稿请用 video-to-text；本地文件抽音轨请用 video-audio-extract。This skill should be used when downloading a video/audio from a URL, choosing a resolution, batch downloading links, or troubleshooting a failed download.
 agent_created: true
 ---
 

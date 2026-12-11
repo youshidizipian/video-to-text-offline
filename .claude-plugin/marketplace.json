@@ -1,0 +1,19 @@
+{
+  "name": "video-to-text-offline",
+  "owner": {
+    "name": "youshidizipian",
+    "url": "https://github.com/youshidizipian"
+  },
+  "metadata": {
+    "description": "视频转文字 / video to text 技能集：离线转写、链接下载、音轨提取",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "video-skills",
+      "source": "./",
+      "description": "视频转文字（video to text）主技能，附链接下载与音轨提取",
+      "keywords": ["video-to-text", "transcription", "视频转文字"]
+    }
+  ]
+}
