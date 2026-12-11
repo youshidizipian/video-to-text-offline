@@ -28,7 +28,7 @@ URL ──(1) video-link-downloader──> 本地视频/音频 ──(2) video-a
 技能目录约定：把每个子目录放进你的 agent 技能根目录（WorkBuddy 默认 `~/.workbuddy/skills/`）。
 
 ```bash
-git clone https://github.com/<owner>/video-to-text-skills.git
+git clone https://github.com/youshidizipian/video-to-text-skills.git
 cd video-to-text-skills
 
 # 方式一：复制（Windows Git Bash / macOS / Linux 均可）
